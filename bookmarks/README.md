@@ -12,3 +12,8 @@ order: 0
 - [Kalshi - Prediction Market for Trading the Future](https://kalshi.com/) <!-- glyphrig: added=2026-11-23 by=joshuacox -->
 - [bilawalsidhu/gods-eye-view: God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai](https://github.com/bilawalsidhu/gods-eye-view) <!-- glyphrig: added=2026-11-23 by=joshuacox -->
 - [Glyphrig — Two-Way Git Bookmark Sync & Digital Garden](https://glyphrig.github.io/Glyphrig/) <!-- glyphrig: added=2026-11-23 by=joshuacox -->
+- [Chrome Web Store Developer Dashboard](https://chrome.google.com/webstore/devconsole/57852504-88f0-4970-9c9f-e4f794ed0815) <!-- glyphrig: added=2026-11-28 by=joshuacox -->
+- [Adding agy (antigravity) by joshuacox · Pull Request #21121 · paperclipai/paperclip](https://github.com/paperclipai/paperclip/pull/21121#pullrequestreview-6024008553) <!-- glyphrig: added=2026-11-28 by=joshuacox -->
+- [WinnegansFake — Scholarly Annotations for Finnegans Wake](https://winnegansfake.com/) <!-- glyphrig: added=2026-11-28 by=joshuacox -->
+- [The Blog of Joshua Cox](https://joshuacox.github.io/) <!-- glyphrig: added=2026-11-28 by=joshuacox -->
+- [WireGuard Road Warrior Setup — OPNsense documentation](https://docs.opnsense.org/manual/how-tos/wireguard-client.html) <!-- glyphrig: added=2026-11-28 by=joshuacox -->
