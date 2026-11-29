@@ -17,3 +17,4 @@ order: 0
 - [WinnegansFake — Scholarly Annotations for Finnegans Wake](https://winnegansfake.com/) <!-- glyphrig: added=2026-11-28 by=joshuacox -->
 - [The Blog of Joshua Cox](https://joshuacox.github.io/) <!-- glyphrig: added=2026-11-28 by=joshuacox -->
 - [WireGuard Road Warrior Setup — OPNsense documentation](https://docs.opnsense.org/manual/how-tos/wireguard-client.html) <!-- glyphrig: added=2026-11-28 by=joshuacox -->
+- [Stirling-Tools/Stirling-PDF: #1 PDF Application on GitHub that lets you edit PDFs on any device anywhere](https://github.com/Stirling-Tools/Stirling-PDF) <!-- glyphrig: added=2026-11-23 by=joshuacox -->
