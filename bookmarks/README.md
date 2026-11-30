@@ -20,3 +20,4 @@ order: 0
 - [Stirling-Tools/Stirling-PDF: #1 PDF Application on GitHub that lets you edit PDFs on any device anywhere](https://github.com/Stirling-Tools/Stirling-PDF) <!-- glyphrig: added=2026-11-23 by=joshuacox -->
 - [crewsaidarr · PyPI](https://pypi.org/project/crewsaidarr/) <!-- glyphrig: added=2026-11-29 by=joshuacox -->
 - [CrewsAIdarr/CrewsAIdarr: CrewsAIdarr](https://github.com/CrewsAIdarr/CrewsAIdarr) <!-- glyphrig: added=2026-11-29 by=joshuacox -->
+- [(3) Massimo on X: "This guy built a squirrel city with over 1,000 homes, complete with cameras to capture how they behave. https://t.co/qu6vBcoiPD" / X](https://x.com/Rainmaker1973/status/2127060011335786806) <!-- glyphrig: added=2026-11-30 by=joshuacox -->
